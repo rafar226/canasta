@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #87CEEB;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    touch-action: none; /* Evita que el celular haga scroll al jugar */
+}
+
+/* Estilo base (PC) */
+canvas {
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    border-bottom: 15px solid #228B22;
+    display: block;
+    /* En PC mantenemos un tamaño fijo o máximo */
+    width: 400px; 
+    height: 600px;
+}
+
+/* Estilo para Celulares (Pantallas de menos de 600px) */
+@media (max-width: 600px) {
+    canvas {
+        width: 100vw;  /* 100% del ancho de la ventana */
+        height: 80vh; /* 80% del alto para dejar espacio al texto */
+        border-bottom-width: 10px;
+    }
+    
+    .info {
+        font-size: 24px;
+        padding: 5px 15px;
+    }
+}
+
+.info {
+    margin-bottom: 15px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    background: rgba(0,0,0,0.2);
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.instrucciones {
+    color: #fff;
+    margin-top: 15px;
+    font-size: 16px;
+    background: rgba(0,0,0,0.1);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
